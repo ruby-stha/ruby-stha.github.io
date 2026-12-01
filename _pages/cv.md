@@ -69,7 +69,7 @@ redirect_from:
 
   <a
     class="cv-download"
-    href="{{ '/files/RubyShrestha_Oct2026.pdf' | relative_url }}"
+    href="{{ '/files/RubyShrestha_CV_Nov2026.pdf' | relative_url }}"
     download>
     Download CV &darr;
   </a>
