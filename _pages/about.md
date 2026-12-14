@@ -312,7 +312,7 @@ redirect_from:
   </ul>
 
   <div class="home-availability">
-    I am seeking full-time <strong>Applied Scientist</strong> or
+    I am seeking <strong>Applied Scientist</strong> or
     <strong>Research Scientist</strong> roles in machine learning,
     with interests spanning generative AI and trustworthy ML,
     starting summer 2027.
@@ -338,7 +338,7 @@ redirect_from:
       </h3>
 
       <p class="home-project-meta">
-        <strong>Accepted at TMLR 2026</strong> &nbsp;·&nbsp; First author
+        <strong>TMLR 2026</strong> &nbsp;·&nbsp; First author
       </p>
 
       <figure class="home-project-figure">
