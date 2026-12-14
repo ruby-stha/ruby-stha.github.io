@@ -69,7 +69,7 @@ redirect_from:
 
   <a
     class="cv-download"
-    href="{{ '/files/RubyShrestha_CV_Nov2026.pdf' | relative_url }}"
+    href="{{ '/files/RubyShrestha_CV.pdf' | relative_url }}"
     download>
     Download CV &darr;
   </a>
@@ -82,7 +82,7 @@ redirect_from:
 <noscript>
   <p>
     Please
-    <a href="{{ '/files/RubyShrestha_Oct2026.pdf' | relative_url }}">
+    <a href="{{ '/files/RubyShrestha_CV.pdf' | relative_url }}">
       open the PDF
     </a>
     to view my CV.
@@ -101,7 +101,7 @@ redirect_from:
         "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
       const pdf = await pdfjsLib.getDocument({
-        url: {{ '/files/RubyShrestha_CV_Nov2026.pdf' | relative_url | jsonify }}
+        url: {{ '/files/RubyShrestha_CV.pdf' | relative_url | jsonify }}
       }).promise;
 
       for (let number = 1; number <= pdf.numPages; number++) {
