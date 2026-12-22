@@ -6,8 +6,16 @@ author_profile: true
 updates:
 - section: '2026'
   year: 2026
+  date: Dec 2026
+  text: 'Two collaborative papers, *[Generalized R-learner for Estimating Potential Outcome and Treatment Effects](https://openreview.net/pdf?id=NP9QcmGoKO)* and *[From Representation Identifiability to Counterfactual Identifiability in Latent Structural Causal Models](https://openreview.net/pdf?id=c7iYch4QMe)*, were accepted at **ICLR 2027**.'
+- section: '2026'
+  year: 2026
+  date: Dec 2026
+  text: 'Delivered a colloquium talk titled *Toward Reliable Deep Generative Modeling Under Attribute Correlations* to first- and second-year PhD students at RIT.'
+- section: '2026'
+  year: 2026
   date: Nov 2026
-  text: 'Our paper, Re-Examining the Impact of Observed Feature Correlations on Minority Image Generation,
+  text: 'Our paper, *[Re-Examining the Impact of Observed Feature Correlations on Minority Image Generation](https://openreview.net/pdf?id=0xAz4cvIiY)*,
     got accepted at **TMLR**.'
 - section: '2026'
   year: 2026
