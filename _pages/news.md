@@ -16,7 +16,7 @@ updates:
   year: 2026
   date: Nov 2026
   text: 'Our paper, *[Re-Examining the Impact of Observed Feature Correlations on Minority Image Generation](https://openreview.net/pdf?id=0xAz4cvIiY)*,
-    got accepted at **TMLR**.'
+    got accepted at **TMLR 2026**.'
 - section: '2026'
   year: 2026
   date: Oct 2026

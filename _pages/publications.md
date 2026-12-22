@@ -192,7 +192,6 @@ author_profile: true
     <div class="pub-meta">
       <span class="pub-badge">TMLR</span>
       <span>2026</span>
-      <span>Accepted</span>
     </div>
 
     <h3 class="pub-title" id="pub-minority-generation">
@@ -257,7 +256,62 @@ author_profile: true
     </div>
   </article>
 
-  <!-- DATS -->
+  <article class="pub-card" aria-labelledby="pub-generalized-r-learner">
+    <div class="pub-meta">
+      <span class="pub-badge">ICLR</span>
+      <span>2027</span>
+      <span>Accepted</span>
+    </div>
+
+    <h3 class="pub-title" id="pub-generalized-r-learner">
+      <a href="https://openreview.net/forum?id=NP9QcmGoKO">
+        Generalized R-learner for Estimating Potential Outcome and Treatment Effects
+      </a>
+    </h3>
+
+    <p class="pub-authors">
+      Suraj Poudel, Bipin Lekhak, <strong>Ruby Shrestha</strong>, Linwei Wang
+    </p>
+
+    <p class="pub-description">
+      Investigates generalized R-learner by utilizing a general nonlinear outcome equation for potential outcome and treatment effect estimation.
+    </p>
+
+    <div class="pub-actions">
+      <a class="pub-link" href="https://openreview.net/pdf?id=NP9QcmGoKO">
+        Paper
+      </a>
+    </div>
+  </article>
+
+  <article class="pub-card" aria-labelledby="pub-counterfactual-identifiability">
+    <div class="pub-meta">
+      <span class="pub-badge">ICLR</span>
+      <span>2027</span>
+      <span>Accepted</span>
+    </div>
+
+    <h3 class="pub-title" id="pub-counterfactual-identifiability">
+      <a href="https://openreview.net/forum?id=c7iYch4QMe">
+        From Representation Identifiability to Counterfactual Identifiability in Latent Structural Causal Models
+      </a>
+    </h3>
+
+    <p class="pub-authors">
+      Yubo Ye, Daniel Dorado Muñoz, <strong>Ruby Shrestha</strong>, Linwei Wang
+    </p>
+
+    <p class="pub-description">
+      Defines counterfactual identifiability on latent structural causal models (SCMs) and investigates whether latent SCMs learned from factual data can be trusted on counterfactuals.
+    </p>
+
+    <div class="pub-actions">
+      <a class="pub-link" href="https://openreview.net/pdf?id=c7iYch4QMe">
+        Paper
+      </a>
+    </div>
+  </article>
+
 
   <article class="pub-card" aria-labelledby="pub-dats">
     <div class="pub-meta">
@@ -303,8 +357,6 @@ author_profile: true
       </details>
     </div>
   </article>
-
-  <!-- Subgroup underrepresentation -->
 
   <article class="pub-card" aria-labelledby="pub-dro">
     <div class="pub-meta">
@@ -361,15 +413,11 @@ author_profile: true
     </div>
   </article>
 
-  <h2 class="pub-section-title">Under Review</h2>
-
-  <!-- Pulsar manuscript (preprint available) -->
-
   <article class="pub-card" aria-labelledby="pub-pulsar">
     <div class="pub-meta">
-      <span class="pub-badge">Under review</span>
-      <span>arXiv preprint available</span>
+      <span class="pub-badge">The Astrophysical Journal</span>
       <span>2026</span>
+      <span>Accepted</span>
     </div>
 
     <h3 class="pub-title" id="pub-pulsar">
@@ -386,7 +434,10 @@ author_profile: true
     </p>
 
     <p class="pub-description">
-      Presents a machine-learning pipeline with Isolation Forest outlier rejection, β-VAE denoising, and Self-Organizing-Map clustering for individual pulsar pulses to support analysis of the 2024 Vela glitch and other pulsars.
+      Presents an unsupervised machine learning pipeline combining
+      Isolation Forest outlier rejection, β-VAE denoising, and
+      Self-Organizing Map clustering to analyze noisy radio-telescope
+      pulses and investigate pulsar emission behavior.
     </p>
 
     <div class="pub-actions">
@@ -401,9 +452,9 @@ author_profile: true
             Lousto, C. O., Shrestha, R., Zubieta, E., Araujo Furlan, S. B.,
             Gancio, G., García, F., del Palacio, S., Missel, R., &amp;
             Wang, L. (2026).
-            <em>Single-pulse reanalysis of the 2024 Vela glitch and new
-            observations of PSR J0437−4715 and PSR J1644−4559.</em>
-            arXiv:2609.03056.
+            Single-pulse reanalysis of the 2024 Vela glitch and new
+            observations of PSR J0437−4715 and PSR J1644−4559.
+            <em>The Astrophysical Journal</em> (accepted).
             https://arxiv.org/abs/2609.03056
           </p>
         </div>

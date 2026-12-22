@@ -369,6 +369,15 @@ redirect_from:
         estimation in causal inference.
       </p>
 
+      <div class="home-project-links">
+        <a href="https://openreview.net/pdf?id=0xAz4cvIiY">
+          Paper
+        </a>
+        <a href="https://github.com/ruby-stha/TMLR_DGM_Minority_Img_Generation">
+          Code
+        </a>
+      </div>
+
     </article>
 
     <article class="home-project">
