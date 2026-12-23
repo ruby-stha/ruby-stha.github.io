@@ -199,12 +199,21 @@ author_profile: true
     </h3>
 
     <p class="pub-authors">
-      <strong>Ruby Shrestha</strong> et al.
+      <strong>Ruby Shrestha</strong>, Nilesh Kumar, Ajay Gopi, Bipin Lekhak, Linwei Wang
     </p>
 
     <p class="pub-description">
       Addresses conflicting assumptions across data augmentation, explainable AI, and causal modeling by systematically examining how feature correlations affect minority image generation and whether existing approaches can mitigate their impact.
     </p>
+
+    <div class="pub-actions">
+      <a class="pub-link" href="https://openreview.net/pdf?id=0xAz4cvIiY">
+        Paper
+      </a>
+      <a class="pub-link" href="https://github.com/ruby-stha/TMLR_DGM_Minority_Img_Generation">
+        Code
+      </a>
+    </div>
   </article>
 
   <!-- ProReGen -->
@@ -240,19 +249,6 @@ author_profile: true
       <a class="pub-link" href="https://iclr.cc/media/PosterPDFs/ICLR%202026/10011751.png?t=1775575313.3895278">
         Poster
       </a>
-
-      <details class="pub-citation">
-        <summary aria-label="Citation for ProReGen">Citation</summary>
-        <div class="pub-citation-text">
-          <p>
-            Shrestha, R., Gopi, A., Meisenzahl, C., Lekhak, B., &amp; Wang, L.
-            (2026). ProReGen: Progressive Residual Generation under Attribute
-            Correlations.
-            <em>International Conference on Learning Representations (ICLR).</em>
-            https://openreview.net/forum?id=2LzYaW032Q
-          </p>
-        </div>
-      </details>
     </div>
   </article>
 
@@ -342,19 +338,6 @@ author_profile: true
       <a class="pub-link" href="https://github.com/maryamTolou/DATS_ICLR2024">
         Code
       </a>
-
-      <details class="pub-citation">
-        <summary aria-label="Citation for DATS">Citation</summary>
-        <div class="pub-citation-text">
-          <p>
-            Toloubidokhti, M., Ye, Y., Missel, R., Jiang, X., Kumar, N.,
-            Shrestha, R., &amp; Wang, L. (2024). DATS: Difficulty-Aware
-            Task Sampler for Meta-Learning Physics-Informed Neural Networks.
-            <em>International Conference on Learning Representations (ICLR).</em>
-            https://openreview.net/forum?id=EvyYFSxdgB
-          </p>
-        </div>
-      </details>
     </div>
   </article>
 
@@ -392,24 +375,6 @@ author_profile: true
       <a class="pub-link" href="https://arxiv.org/pdf/2308.06434">
         Paper
       </a>
-
-      <details class="pub-citation">
-        <summary aria-label="Citation for subgroup underrepresentation paper">
-          Citation
-        </summary>
-        <div class="pub-citation-text">
-          <p>
-            Kumar, N., Shrestha, R., Li, Z., &amp; Wang, L. (2023).
-            Distributionally Robust Optimization and Invariant Representation
-            Learning for Addressing Subgroup Underrepresentation:
-            Mechanisms and Limitations. In
-            <em>Clinical Image-Based Procedures, Fairness of AI in Medical
-            Imaging, and Ethical and Philosophical Issues in Medical Imaging</em>
-            (pp. 183–193). Springer.
-            https://arxiv.org/abs/2308.06434
-          </p>
-        </div>
-      </details>
     </div>
   </article>
 
@@ -444,21 +409,6 @@ author_profile: true
       <a class="pub-link" href="https://arxiv.org/pdf/2609.03056">
         Paper
       </a>
-
-      <details class="pub-citation">
-        <summary aria-label="Citation for Vela glitch paper">Citation</summary>
-        <div class="pub-citation-text">
-          <p>
-            Lousto, C. O., Shrestha, R., Zubieta, E., Araujo Furlan, S. B.,
-            Gancio, G., García, F., del Palacio, S., Missel, R., &amp;
-            Wang, L. (2026).
-            Single-pulse reanalysis of the 2024 Vela glitch and new
-            observations of PSR J0437−4715 and PSR J1644−4559.
-            <em>The Astrophysical Journal</em> (accepted).
-            https://arxiv.org/abs/2609.03056
-          </p>
-        </div>
-      </details>
     </div>
   </article>
 
